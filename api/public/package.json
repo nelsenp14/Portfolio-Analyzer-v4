@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-analyzer",
+  "private": true
+}
+```
+
+Click **Commit changes** → **Commit changes**.
+
+---
+
+**Check:** Your repo should now show this on the main page:
+```
+api/
+public/
+README.md
+package.json
